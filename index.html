@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <!-- consent-head:start -->
+  <script src="js/consent-bootstrap.js"></script>
+  <link rel="stylesheet" href="css/consent.css">
+  <script defer src="js/consent-ui.js"></script>
+  <!-- consent-head:end -->
+  
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explora el tarot de forma interactiva con una carta diaria y lecturas de amor, trabajo y crecimiento personal.">
+  <meta name="theme-color" content="#100b19">
+  <title>Tarot interactivo | Lecturas y reflexión</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/site.css?v=3">
+  <script defer src="data/arcanos.js"></script>
+  <script defer src="js/art.js"></script>
+  <script defer src="js/home.js"></script>
+  <!-- social-meta:start -->
+  <link rel="canonical" href="https://tarot-platform-gm26.web.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tarot interactivo | Lecturas y reflexión">
+  <meta property="og:description" content="Explora el tarot de forma interactiva con una carta diaria y lecturas de amor, trabajo y crecimiento personal.">
+  <meta property="og:url" content="https://tarot-platform-gm26.web.app/">
+  <meta property="og:image" content="https://tarot-platform-gm26.web.app/assets/og-tarot.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tarot interactivo | Lecturas y reflexión">
+  <meta name="twitter:description" content="Explora el tarot de forma interactiva con una carta diaria y lecturas de amor, trabajo y crecimiento personal.">
+  <meta name="twitter:image" content="https://tarot-platform-gm26.web.app/assets/og-tarot.png">
+  <!-- social-meta:end -->
+</head>
+<body>
+  <!-- consent-ui:start -->
+  <section id="consent-banner" class="consent-banner" aria-labelledby="consent-banner-title" hidden>
+    <h2 id="consent-banner-title">Tus preferencias de privacidad</h2>
+    <p>Usamos tecnologías necesarias para el sitio. Con tu permiso, activamos analítica y publicidad.
+      Consulta la <a href="cookies.html">política de cookies</a> y la <a href="privacidad.html">política de privacidad</a>.</p>
+    <div class="consent-actions">
+      <button type="button" class="consent-btn" data-consent-action="all">Aceptar todas</button>
+      <button type="button" class="consent-btn" data-consent-action="reject">Rechazar opcionales</button>
+      <button type="button" class="consent-btn" data-consent-action="settings">Configurar preferencias</button>
+    </div>
+  </section>
+  <dialog id="consent-dialog" class="consent-dialog" aria-labelledby="consent-dialog-title">
+    <h2 id="consent-dialog-title">Configurar cookies</h2>
+    <p>Elige qué categorías opcionales autorizas. Al retirar una autorización activa puede recargarse la página.</p>
+    <div class="consent-option"><input type="checkbox" checked disabled id="consent-necessary">
+      <label for="consent-necessary">Necesarias · Guardar tu elección y prestar el servicio.</label></div>
+    <div class="consent-option"><input type="checkbox" id="consent-analytics">
+      <label for="consent-analytics">Analítica · Medición del uso mediante Google Analytics.</label></div>
+    <div class="consent-option"><input type="checkbox" id="consent-advertising">
+      <label for="consent-advertising">Publicidad · Anuncios de Monetag, que pueden personalizarse.</label></div>
+    <div class="consent-actions">
+      <button type="button" class="consent-btn" data-consent-action="save">Guardar preferencias</button>
+      <button type="button" class="consent-btn" data-consent-action="reject">Rechazar opcionales</button>
+      <button type="button" class="consent-btn" data-consent-action="all">Aceptar todas</button>
+      <button type="button" class="consent-btn" data-consent-action="close">Cerrar</button>
+    </div>
+  </dialog>
+  <p id="consent-message" class="consent-status" role="status" aria-live="polite"></p>
+  <!-- consent-ui:end -->
+  
+  
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="identity" href="index.html" aria-label="Tarot interactivo, inicio"><span class="brand-mark" aria-hidden="true">☾</span><span>Tarot <em>interactivo</em></span></a>
+      <nav aria-label="Navegación principal">
+        <a class="active" href="index.html" aria-current="page">Inicio</a>
+        <a href="tarot-diario.html">Tarot diario</a>
+        <a href="#lecturas">Lecturas</a>
+        <a href="#guia">Guía</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-inner wrap">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="tiny-star">✦</span> EXPERIENCIA DE TAROT</p>
+          <h1>Una pausa para<br>leer las <span>estrellas.</span></h1>
+          <p class="lead">Explora los arcanos, descubre nuevas perspectivas y conecta contigo a través de una lectura de tarot interactiva.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="tres-cartas.html">Comenzar lectura <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="tarot-diario.html">Carta del día <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="quiet-note"><span aria-hidden="true">✧</span> Sin registro · A tu ritmo</p>
+        </div>
+        <div class="hero-art" id="hero-art" aria-hidden="true"></div>
+      </div>
+    </section>
+    <section class="reading-section wrap" id="tematicas">
+      <div class="section-heading">
+        <div><p class="eyebrow">ELIGE UNA INTENCIÓN</p><h2>Lecturas temáticas</h2></div>
+        <p>Explora el tema que hoy ocupa tu atención.</p>
+      </div>
+      <div class="reading-grid theme-grid">
+        <a class="reading-tile theme-tile" href="tarot-amor.html">
+          <svg class="theme-icon" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29"/><path d="M32 47 C26 40 13 32 16 23 C19 15 28 16 32 24 C36 16 45 15 48 23 C51 32 38 40 32 47Z"/><path d="M32 12v5 M10 33h5 M49 33h5"/></svg>
+          <span class="tile-index">AMOR</span><h3>Amor</h3><p>Vínculos, sentimientos, relaciones y emociones.</p><span class="tile-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="reading-tile theme-tile" href="trabajo-dinero.html">
+          <svg class="theme-icon" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29"/><path d="M32 12 50 32 32 52 14 32Z M32 20 43 32 32 44 21 32Z M14 32h36 M32 12v40"/></svg>
+          <span class="tile-index">TRABAJO</span><h3>Trabajo y dinero</h3><p>Decisiones, oportunidades, proyectos y caminos profesionales.</p><span class="tile-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="reading-tile theme-tile" href="crecimiento-personal.html">
+          <svg class="theme-icon" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29"/><path d="M32 10 Q34 28 52 32 Q34 35 32 54 Q29 35 12 32 Q29 28 32 10Z M20 20l24 24 M44 20 20 44"/></svg>
+          <span class="tile-index">CRECIMIENTO</span><h3>Crecimiento personal</h3><p>Autoconocimiento, cambios, desarrollo personal y reflexión.</p><span class="tile-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+    <section class="reading-section wrap" id="lecturas">
+      <div class="section-heading">
+        <div><p class="eyebrow">ELIGE TU EXPERIENCIA</p><h2>Lecturas de tarot</h2></div>
+        <p>Una pregunta, una intención o simplemente curiosidad. Elige cómo empezar.</p>
+      </div>
+      <div class="reading-grid">
+        <a class="reading-tile" href="tarot-diario.html"><span class="tile-symbol" aria-hidden="true">☼</span><span class="tile-index">01 / DIARIA</span><h3>Tarot diario</h3><p>Una carta para acompañar tu día.</p><span class="tile-arrow" aria-hidden="true">↗</span></a>
+        <a class="reading-tile" href="una-carta.html"><span class="tile-symbol" aria-hidden="true">✧</span><span class="tile-index">02 / UNA CARTA</span><h3>Una carta</h3><p>Una perspectiva para tu pregunta.</p><span class="tile-arrow" aria-hidden="true">↗</span></a>
+        <a class="reading-tile" href="tres-cartas.html"><span class="tile-symbol" aria-hidden="true">☷</span><span class="tile-index">03 / TRES CARTAS</span><h3>Pasado, presente y futuro</h3><p>Observa tu camino desde tres posiciones.</p><span class="tile-arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <!-- home-editorial:start -->
+    <div class="wrap home-editorial">
+      <section class="arcana-entry" aria-labelledby="inicio-que-es">
+        <h2 id="inicio-que-es">¿Qué es Tarot Platform?</h2>
+        <p>Este espacio gratuito de tarot interactivo te permite explorar los significados de las cartas y utilizarlos como punto de partida para la reflexión personal. Puedes empezar por la carta del día o elegir una lectura según la situación que quieras observar.</p>
+        <p>La experiencia está pensada para el entretenimiento y el autoconocimiento. Las cartas ofrecen símbolos para pensar en tus preguntas y no garantizan acontecimientos futuros.</p>
+      </section>
+      <section class="arcana-entry" aria-labelledby="inicio-funcionamiento">
+        <h2 id="inicio-funcionamiento">Cómo funciona el tarot interactivo</h2>
+        <p>Elige una modalidad en la página de inicio. En las lecturas de una o tres cartas puedes recorrer el abanico y seleccionar las cartas en orden. En el tarot diario revelas la carta asignada a la fecha local de tu dispositivo.</p>
+        <p>Al revelar la carta verás su nombre, imagen e interpretación. Lee el mensaje pensando en tu pregunta y observa qué detalle te resulta útil. Puedes comenzar otra lectura o compartir el resultado con las opciones disponibles.</p>
+      </section>
+      <section class="arcana-entry" aria-labelledby="inicio-modalidades">
+        <h2 id="inicio-modalidades">Elige tu tipo de lectura</h2>
+        <ul>
+          <li><a class="text-link" href="tarot-diario.html">Tarot diario</a> · Una reflexión vinculada a la fecha para comenzar la jornada.</li>
+          <li><a class="text-link" href="una-carta.html">Una carta</a> · Una perspectiva centrada en una pregunta o intención.</li>
+          <li><a class="text-link" href="tres-cartas.html">Tres cartas</a> · Explora pasado, presente y una dirección posible.</li>
+          <li><a class="text-link" href="tarot-amor.html">Tarot del amor</a> · Observa tus vínculos y tu manera de comunicarte.</li>
+          <li><a class="text-link" href="trabajo-dinero.html">Trabajo y dinero</a> · Reflexiona sobre prioridades profesionales y económicas.</li>
+          <li><a class="text-link" href="crecimiento-personal.html">Crecimiento personal</a> · Explora hábitos y experiencias de aprendizaje.</li>
+        </ul>
+      </section>
+      <section class="guide" id="guia" aria-labelledby="inicio-arcanos">
+        <h2 id="inicio-arcanos">Conoce los 22 arcanos mayores</h2>
+        <p>Los arcanos mayores son un conjunto de 22 cartas del tarot asociadas a imágenes y temas simbólicos, como los comienzos, las decisiones y los cambios de etapa. Esta plataforma utiliza esos arcanos en sus lecturas.</p>
+        <a class="guide-link" href="guia-arcanos.html">Explorar la guía de los 22 arcanos →</a>
+      </section>
+      <section class="arcana-entry" aria-labelledby="inicio-aprovechar">
+        <h2 id="inicio-aprovechar">Cómo aprovechar una lectura de tarot</h2>
+        <p>Formula una pregunta clara sobre algo que puedas observar. Por ejemplo, «¿qué necesito aclarar antes de una conversación?» abre espacio para pensar en tus opciones.</p>
+        <p>Considera tu contexto al leer la interpretación. Puedes anotar una idea útil y decidir qué hacer con ella. Las cartas no son predicciones infalibles ni sustituyen información fiable para decisiones importantes.</p>
+      </section>
+      <section class="arcana-entry" aria-labelledby="inicio-faq">
+        <h2 id="inicio-faq">Preguntas frecuentes</h2>
+        <h3>¿Tarot Platform es gratuito?</h3>
+        <p>Sí. Las lecturas y la guía disponibles aquí son gratuitas.</p>
+        <h3>¿Necesito registrarme?</h3>
+        <p>No. Puedes elegir una lectura y consultar la guía sin crear una cuenta.</p>
+        <h3>¿Puedo realizar diferentes tipos de lecturas?</h3>
+        <p>Sí. Puedes elegir la carta diaria, una tirada de una o tres cartas y las lecturas temáticas de amor, trabajo y dinero o crecimiento personal.</p>
+        <h3>¿Las interpretaciones son predicciones seguras?</h3>
+        <p>No. Son interpretaciones simbólicas para el entretenimiento y la reflexión personal.</p>
+        <h3>¿Puedo compartir una lectura?</h3>
+        <p>Sí. Después de revelar el resultado puedes usar las opciones para compartir, copiar el enlace o descargar una imagen. Revisa lo que vas a compartir antes de enviarlo.</p>
+      </section>
+    </div>
+    <!-- home-editorial:end -->
+  </main>
+  <!-- site-footer:start -->
+  <footer class="site-footer">
+    <div class="wrap">Tarot interactivo <span>· Entretenimiento y reflexión personal</span>
+      <nav class="consent-links" aria-label="Información legal">
+        <a href="aviso-legal.html">Aviso legal</a>
+        <a href="privacidad.html">Privacidad</a>
+        <a href="cookies.html">Cookies</a>
+        <a href="terminos.html">Términos</a>
+        <a href="descargo.html">Descargo</a>
+        <button type="button" data-consent-open>Configurar cookies</button>
+      </nav>
+    </div>
+  </footer>
+  <!-- site-footer:end -->
+</body>
+</html>

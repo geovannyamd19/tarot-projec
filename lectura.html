@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <!-- consent-head:start -->
+  <script src="js/consent-bootstrap.js"></script>
+  <link rel="stylesheet" href="css/consent.css">
+  <script defer src="js/consent-ui.js"></script>
+  <!-- consent-head:end -->
+  
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Realiza una lectura interactiva de tarot y explora el significado de tus cartas para la reflexión personal.">
+  <meta name="theme-color" content="#100b19">
+  <title>Lectura de tarot | Tarot interactivo</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/site.css?v=3">
+  <script defer src="data/arcanos.js"></script>
+  <script defer src="data/narrativas.js"></script>
+  <script defer src="data/invertidas-tematicas.js"></script>
+  <script defer src="js/art.js"></script>
+  <script defer src="js/site-config.js"></script>
+  <script defer src="js/domain/readings.js"></script>
+  <script defer src="js/sound.js"></script>
+  <script defer src="js/sharing.js?v=3"></script>
+  <script defer src="js/visual-card.js?v=3"></script>
+  <script defer src="js/reading.js?v=3"></script>
+  <!-- social-meta:start -->
+  <link rel="canonical" href="https://tarot-platform-gm26.web.app/lectura">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lectura de tarot | Tarot interactivo">
+  <meta property="og:description" content="Realiza una lectura interactiva de tarot y explora el significado de tus cartas para la reflexión personal.">
+  <meta property="og:url" content="https://tarot-platform-gm26.web.app/lectura">
+  <meta property="og:image" content="https://tarot-platform-gm26.web.app/assets/og-tarot.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lectura de tarot | Tarot interactivo">
+  <meta name="twitter:description" content="Realiza una lectura interactiva de tarot y explora el significado de tus cartas para la reflexión personal.">
+  <meta name="twitter:image" content="https://tarot-platform-gm26.web.app/assets/og-tarot.png">
+  <!-- social-meta:end -->
+</head>
+<body>
+  <!-- consent-ui:start -->
+  <section id="consent-banner" class="consent-banner" aria-labelledby="consent-banner-title" hidden>
+    <h2 id="consent-banner-title">Tus preferencias de privacidad</h2>
+    <p>Usamos tecnologías necesarias para el sitio. Con tu permiso, activamos analítica y publicidad.
+      Consulta la <a href="cookies.html">política de cookies</a> y la <a href="privacidad.html">política de privacidad</a>.</p>
+    <div class="consent-actions">
+      <button type="button" class="consent-btn" data-consent-action="all">Aceptar todas</button>
+      <button type="button" class="consent-btn" data-consent-action="reject">Rechazar opcionales</button>
+      <button type="button" class="consent-btn" data-consent-action="settings">Configurar preferencias</button>
+    </div>
+  </section>
+  <dialog id="consent-dialog" class="consent-dialog" aria-labelledby="consent-dialog-title">
+    <h2 id="consent-dialog-title">Configurar cookies</h2>
+    <p>Elige qué categorías opcionales autorizas. Al retirar una autorización activa puede recargarse la página.</p>
+    <div class="consent-option"><input type="checkbox" checked disabled id="consent-necessary">
+      <label for="consent-necessary">Necesarias · Guardar tu elección y prestar el servicio.</label></div>
+    <div class="consent-option"><input type="checkbox" id="consent-analytics">
+      <label for="consent-analytics">Analítica · Medición del uso mediante Google Analytics.</label></div>
+    <div class="consent-option"><input type="checkbox" id="consent-advertising">
+      <label for="consent-advertising">Publicidad · Anuncios de Monetag, que pueden personalizarse.</label></div>
+    <div class="consent-actions">
+      <button type="button" class="consent-btn" data-consent-action="save">Guardar preferencias</button>
+      <button type="button" class="consent-btn" data-consent-action="reject">Rechazar opcionales</button>
+      <button type="button" class="consent-btn" data-consent-action="all">Aceptar todas</button>
+      <button type="button" class="consent-btn" data-consent-action="close">Cerrar</button>
+    </div>
+  </dialog>
+  <p id="consent-message" class="consent-status" role="status" aria-live="polite"></p>
+  <!-- consent-ui:end -->
+  
+  
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="identity" href="index.html" aria-label="Tarot interactivo, inicio"><span class="brand-mark" aria-hidden="true">☾</span><span>Tarot <em>interactivo</em></span></a>
+      <nav aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="tarot-diario.html" id="daily-nav">Tarot diario</a>
+        <a href="index.html#lecturas">Lecturas</a>
+        <a href="index.html#guia">Guía</a>
+      </nav>
+    </div>
+  </header>
+  <main class="reading-page wrap">
+    <a class="back-link" href="index.html#lecturas">← Todas las lecturas</a>
+    <section class="reading-intro">
+      <p class="eyebrow" id="mode-label">LECTURA DE TAROT</p>
+      <h1 id="reading-title">Lectura de tarot</h1>
+      <p id="reading-description">Elige una carta para explorar su significado.</p>
+    </section>
+    <section class="reading-panel" aria-label="Mesa de lectura">
+      <div class="table-toolbar">
+        <span class="table-caption">✦ Mesa de tarot</span>
+        <button class="small-control" id="sound-toggle" type="button" aria-pressed="false">♪ Sonido apagado</button>
+      </div>
+      <div id="selection-area">
+        <p class="reading-invitation" id="invitation"></p>
+        <div class="deck-stage" id="deck-stage">
+          <div class="deck" id="deck" aria-label="Cartas boca abajo"></div>
+        </div>
+        <div class="deck-navigation" id="deck-navigation">
+          <button class="small-control" id="previous-page" type="button" aria-label="Cartas anteriores">←</button>
+          <span id="page-indicator" aria-live="polite"></span>
+          <button class="small-control" id="next-page" type="button" aria-label="Cartas siguientes">→</button>
+        </div>
+        <div class="reading-controls">
+          <button class="button secondary" id="shuffle" type="button">⟳ Barajar cartas</button>
+        </div>
+      </div>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+      <section id="results" hidden aria-label="Resultado de la lectura" tabindex="-1">
+        <div class="result-intro"><p class="eyebrow">TU LECTURA</p><h2>El mensaje de las cartas</h2></div>
+        <div class="result-grid" id="result-grid"></div>
+        <div class="share-area">
+          <h3>¿Te resonó esta lectura?</h3>
+          <p>Quizás alguien de tu entorno también quiera descubrir su propio mensaje. Comparte esta experiencia.</p>
+          <div class="reading-controls">
+            <button class="button secondary" id="facebook" type="button">Facebook ↗</button>
+            <button class="button secondary" id="whatsapp" type="button">WhatsApp ↗</button>
+            <button class="button secondary" id="customize" type="button" aria-expanded="false" aria-controls="card-studio">Descargar imagen</button>
+            <button class="button secondary" id="copy-link" type="button">Copiar enlace</button>
+            <button class="button secondary" id="create-challenge" type="button" aria-expanded="false" aria-controls="challenge-panel">Crear reto de tres cartas</button>
+            <button class="button secondary" id="native-share" type="button" hidden>Compartir…</button>
+            <button class="button primary" id="restart" type="button">Nueva lectura</button>
+          </div>
+          <p id="sharing-note"></p>
+          <p id="share-status" role="status" aria-live="polite"></p>
+        </div>
+        <section id="challenge-panel" class="challenge-panel" hidden aria-label="Reto de tres cartas">
+          <h3>Una carta para otra persona</h3>
+          <p>Comparte tres cartas boca abajo para que alguien elija la suya y descubra su mensaje.</p>
+          <div id="challenge-preview" class="challenge-preview" aria-hidden="true"></div>
+          <div class="reading-controls">
+            <a class="button secondary" id="challenge-try" href="lectura.html">Probar el reto</a>
+            <button class="button secondary" id="challenge-copy" type="button">Copiar enlace del reto</button>
+            <button class="button secondary" id="challenge-whatsapp" type="button">Enviar reto por WhatsApp ↗</button>
+          </div>
+          <p id="challenge-status" role="status"></p>
+        </section>
+        <section id="card-studio" class="card-studio" hidden aria-label="Personalizar tarjeta" tabindex="-1">
+          <h3>Personaliza tu tarjeta</h3>
+          <p>La foto y el alias se usan solo en esta vista. Puedes retirarlos en cualquier momento.</p>
+          <div class="studio-layout">
+            <div class="studio-fields">
+              <label for="card-format">Formato</label>
+              <select id="card-format"><option value="vertical">Vertical</option><option value="square">Cuadrado</option></select>
+              <label for="card-alias">Nombre o alias opcional</label>
+              <input id="card-alias" type="text" maxlength="32" autocomplete="off" placeholder="Tu alias">
+              <label for="card-photo">Foto opcional</label>
+              <input id="card-photo" type="file" accept="image/*">
+              <button class="small-control" id="remove-photo" type="button" disabled>Quitar foto</button>
+              <p id="photo-status" role="status"></p>
+              <button class="button primary" id="download" type="button" disabled>↓ Descargar PNG</button>
+              <button class="button secondary" id="share-image" type="button" hidden>Compartir imagen</button>
+            </div>
+            <canvas id="card-preview" role="img" aria-label="Vista previa de la tarjeta de tarot"></canvas>
+          </div>
+        </section>
+      </section>
+      <p class="disclaimer">Experiencia de entretenimiento y reflexión personal. Las cartas no garantizan acontecimientos futuros.</p>
+    </section>
+    <dialog id="sharing-setup" class="sharing-dialog" aria-labelledby="sharing-setup-title">
+      <h2 id="sharing-setup-title">Configurar enlace público</h2>
+      <p>Para compartir esta lectura con otras personas, configura la URL HTTPS pública en <code>config/site.json</code> y regenera las páginas.</p>
+      <form method="dialog"><button class="button primary">Cerrar</button></form>
+    </dialog>
+    <noscript><p>Activa JavaScript para realizar una lectura interactiva.</p></noscript>
+  </main>
+  <!-- site-footer:start -->
+  <footer class="site-footer">
+    <div class="wrap">Tarot interactivo <span>· Entretenimiento y reflexión personal</span>
+      <nav class="consent-links" aria-label="Información legal">
+        <a href="aviso-legal.html">Aviso legal</a>
+        <a href="privacidad.html">Privacidad</a>
+        <a href="cookies.html">Cookies</a>
+        <a href="terminos.html">Términos</a>
+        <a href="descargo.html">Descargo</a>
+        <button type="button" data-consent-open>Configurar cookies</button>
+      </nav>
+    </div>
+  </footer>
+  <!-- site-footer:end -->
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "firebase-debug.log",
+      "**/.*",
+      "**/node_modules/**",
+      "tests/**",
+      "scripts/**",
+      "config/**",
+      "docs/**",
+      "*.md",
+      "**/*.md"
+    ],
+    "cleanUrls": true
+  }
+}

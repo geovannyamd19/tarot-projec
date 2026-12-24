@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tarot-platform-gm26.web.app/sitemap.xml

@@ -1,0 +1,23 @@
+[hidden] { display:none !important }
+.consent-banner,.consent-dialog {
+  color:var(--text,#f1e9f4); background:#21172d; border:1px solid #725783;
+  border-radius:12px; padding:18px; font:inherit;
+}
+.consent-banner { margin:12px auto; width:min(94%,1100px) }
+.consent-banner h2,.consent-dialog h2 { font-size:1.35rem; margin:0 0 6px }
+.consent-banner p,.consent-dialog p { margin:6px 0 12px; line-height:1.5 }
+.consent-actions,.consent-links { display:flex; flex-wrap:wrap; gap:10px; align-items:center }
+.consent-btn {
+  background:#342442; color:#fff2d7; border:1px solid #b89a64; border-radius:8px;
+  padding:9px 14px; font:inherit; cursor:pointer;
+}
+.consent-btn:focus-visible,.consent-links a:focus-visible { outline:2px solid #f4d38c; outline-offset:3px }
+.consent-dialog { width:min(92vw,480px); max-height:85vh; overflow:auto }
+.consent-dialog::backdrop { background:#100b19bb }
+.consent-option { display:flex; gap:10px; align-items:start; padding:9px 0 }
+.consent-option input { margin-top:5px; accent-color:#c5a56c }
+.consent-links { justify-content:center; margin-top:9px; font-size:.9rem }
+.consent-links a,.consent-banner a { color:#e3c88f; text-decoration:underline }
+.consent-links button { font:inherit; color:#e3c88f; background:none; border:0; text-decoration:underline; cursor:pointer }
+.consent-status { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
+@media (max-width:480px) { .consent-actions .consent-btn { flex:1 1 100% } }

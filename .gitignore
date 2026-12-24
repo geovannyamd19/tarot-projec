@@ -1,0 +1,6 @@
+.firebase/
+.vscode/
+node_modules/
+firebase-debug.log
+*-debug.log
+googledc5811d838029ccc.html

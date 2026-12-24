@@ -1,0 +1,25 @@
+/* Matices invertidos específicos para cada tema, en orden de arcano mayor. */
+window.TarotReversedThemes = [
+  ["La novedad puede ilusionarte tanto que olvides preguntar qué necesita la otra persona.","Antes de lanzarte, prueba tu idea a pequeña escala.","Observa si empiezas cosas para escapar de una incomodidad."],
+  ["Quizá estés intentando convencer antes de escuchar lo que deseas compartir.","Revisa si tus recursos están dispersos entre demasiadas tareas.","Recuerda que dominar una habilidad también implica aceptar sus límites."],
+  ["Una duda guardada puede crecer hasta parecer una certeza. Busca una conversación tranquila.","Si falta información, formula la pregunta concreta que necesitas resolver.","Pon nombre a la confusión antes de interpretar cada sensación."],
+  ["El cuidado puede volverse agotador si tus necesidades quedan siempre al final.","Un proyecto que necesita descanso quizá esté pidiendo otro ritmo.","Observa dónde das demasiado y qué pequeño gesto de cuidado necesitas tú."],
+  ["Un acuerdo demasiado rígido puede dejar poco espacio para expresar necesidades.","Revisa qué regla de trabajo sigue siendo útil y cuál dificulta adaptarte.","Prueba una disciplina con margen para cambiar de opinión."],
+  ["Una expectativa heredada puede estar pesando sobre vuestra manera de relacionaros.","Cuestiona un procedimiento que sigues solo por costumbre.","Elige conscientemente qué enseñanza quieres conservar."],
+  ["La duda puede señalar valores distintos que todavía no habéis conversado.","Si dos opciones compiten, aclara primero qué compromiso te importa más.","Nombra la elección que evitas y el valor que está en juego."],
+  ["Avanzar a ritmos distintos puede generar presión. Hablad del rumbo antes de acelerar.","Si te dispersas entre metas, elige una prioridad medible.","Una pausa breve puede ayudarte a recuperar la dirección."],
+  ["La dureza contigo puede dificultar expresar afecto con serenidad.","Observa si estás sosteniendo el esfuerzo a costa de tu descanso.","Trata la autocrítica como una señal para practicar paciencia."],
+  ["El silencio puede protegerte o alejarte. Considera pedir compañía si la necesitas.","Contrasta tus conclusiones con alguien de confianza antes de aislarte en una tarea.","Pregúntate cuándo la introspección deja de ayudarte a conectar."],
+  ["Una rutina repetida puede ocultar una necesidad de cambio compartido.","Prepara una alternativa sencilla si te cuesta adaptarte a un giro.","Reconoce qué parte de un ciclo intentas mantener inmóvil."],
+  ["Antes de atribuir intenciones, escucha cómo vivió el acuerdo la otra parte.","Comprueba las condiciones que quizá pasaste por alto al decidir.","Revisa un juicio propio con información nueva."],
+  ["Una espera sin conversación puede dejar dudas creciendo entre vosotros.","Define qué dato necesitas y cuándo volverás a revisar la decisión.","Distingue una pausa que te ayuda de una espera que te paraliza."],
+  ["Aferrarte a una dinámica conocida puede dificultar hablar de su cambio.","Identifica un compromiso que mantienes por inercia.","Nombra lo que te cuesta soltar y date tiempo para hacerlo."],
+  ["Si la comunicación se desborda, acordad un ritmo que deje espacio para escuchar.","Un exceso de tareas puede pedir redistribuir recursos.","Busca un ajuste pequeño que te devuelva equilibrio esta semana."],
+  ["Observa si el miedo a perder el vínculo limita tu autonomía.","Revisa si un hábito de gasto o trabajo está ganando demasiado peso.","Reconocer un patrón sin juzgarte abre espacio para elegir."],
+  ["Evitar una conversación difícil puede mantener la tensión en silencio.","Revisa la parte de tu plan que depende de una sola condición.","Una certeza incómoda puede ser el punto de partida para reconstruir."],
+  ["Si la confianza está cansada, considera un gesto sincero y concreto.","Una meta cercana puede devolver impulso cuando cuesta ver progreso.","Busca una señal pequeña de avance que puedas reconocer hoy."],
+  ["Una duda compartida puede aclararse con una pregunta sencilla.","Comprueba la información ambigua antes de comprometer recursos.","Nombrar una emoción puede ayudarte a distinguirla de un hecho."],
+  ["La presión por estar siempre bien puede ocultar una necesidad de apoyo.","Reconoce los avances sin exigirte mantener siempre el mismo ritmo.","Date permiso para sentir días luminosos y días más lentos."],
+  ["El temor al juicio puede retrasar una conversación honesta.","Revisa qué decisión pospones por miedo a la opinión ajena.","Escucha tu propia evaluación antes de buscar aprobación."],
+  ["Un detalle pendiente puede impedir reconocer lo que ya habéis construido.","Identifica qué falta para cerrar una etapa de trabajo.","Celebra lo aprendido aunque quede un último asunto por resolver."]
+];

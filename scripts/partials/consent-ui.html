@@ -1,0 +1,29 @@
+  <!-- consent-ui:start -->
+  <section id="consent-banner" class="consent-banner" aria-labelledby="consent-banner-title" hidden>
+    <h2 id="consent-banner-title">Tus preferencias de privacidad</h2>
+    <p>Usamos tecnologías necesarias para el sitio. Con tu permiso, activamos analítica y publicidad.
+      Consulta la <a href="cookies.html">política de cookies</a> y la <a href="privacidad.html">política de privacidad</a>.</p>
+    <div class="consent-actions">
+      <button type="button" class="consent-btn" data-consent-action="all">Aceptar todas</button>
+      <button type="button" class="consent-btn" data-consent-action="reject">Rechazar opcionales</button>
+      <button type="button" class="consent-btn" data-consent-action="settings">Configurar preferencias</button>
+    </div>
+  </section>
+  <dialog id="consent-dialog" class="consent-dialog" aria-labelledby="consent-dialog-title">
+    <h2 id="consent-dialog-title">Configurar cookies</h2>
+    <p>Elige qué categorías opcionales autorizas. Al retirar una autorización activa puede recargarse la página.</p>
+    <div class="consent-option"><input type="checkbox" checked disabled id="consent-necessary">
+      <label for="consent-necessary">Necesarias · Guardar tu elección y prestar el servicio.</label></div>
+    <div class="consent-option"><input type="checkbox" id="consent-analytics">
+      <label for="consent-analytics">Analítica · Medición del uso mediante Google Analytics.</label></div>
+    <div class="consent-option"><input type="checkbox" id="consent-advertising">
+      <label for="consent-advertising">Publicidad · Anuncios de Monetag, que pueden personalizarse.</label></div>
+    <div class="consent-actions">
+      <button type="button" class="consent-btn" data-consent-action="save">Guardar preferencias</button>
+      <button type="button" class="consent-btn" data-consent-action="reject">Rechazar opcionales</button>
+      <button type="button" class="consent-btn" data-consent-action="all">Aceptar todas</button>
+      <button type="button" class="consent-btn" data-consent-action="close">Cerrar</button>
+    </div>
+  </dialog>
+  <p id="consent-message" class="consent-status" role="status" aria-live="polite"></p>
+  <!-- consent-ui:end -->
